@@ -175,15 +175,6 @@ cd ../staging && terraform apply -var="security_account_id=$SECURITY_ACCOUNT_ID"
 
 ---
 
-## What this does not cover
-
-- **AWS IAM Identity Center (SSO) configuration** — user-facing SSO for the developer role assumption requires Identity Center setup beyond this Terraform scope
-- **HIPAA BAA with AWS** — must be signed through the AWS console before PHI can legally be stored; this architecture creates the technical prerequisite
-- **PCI DSS scoping** — if the platform processes card payments, a separate QSA engagement is required
-- **WAF and DDoS protection** — Shield Advanced and WAF rule groups are a separate security layer
-- **Penetration testing** — architecture readiness is not a substitute for a third-party pen test before SOC 2 audit
-
----
 
 ## Skills demonstrated
 
